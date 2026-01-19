@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="size_large_radius">30.dp</dimen>
+    <dimen name="size_normal_radius">10.dp</dimen>
+    <dimen name="size_small_radius">5.dp</dimen>
+    <dimen name="padding_extra_small">5.dp</dimen>
+    <dimen name="padding_small">10.dp</dimen>
+    <dimen name="padding_normal">20.dp</dimen>
+    <dimen name="padding_Large">40.dp</dimen>
+    <dimen name="spacer_height_extra_small">5.dp</dimen>
+    <dimen name="border_width_normal">1.dp</dimen>
+    <dimen name="spacer_height_small">10.dp</dimen>
+    <dimen name="spacer_height_normal">20.dp</dimen>
+    <dimen name="spacer_height_large">50.dp</dimen>
+    <dimen name="button_height">56.dp</dimen>
+    <dimen name="app_name_size">40.sp</dimen>
+    <dimen name="title_size">20.sp</dimen>
+    <dimen name="body_size">16.sp</dimen>
+    <dimen name="image_size_extra_small">18.dp</dimen>
+    <dimen name="image_size_small">24.dp</dimen>
+    <dimen name="image_size_medium">40.dp</dimen>
+    <dimen name="image_size_normal">48.dp</dimen>
+    <dimen name="image_size_large">100.dp</dimen>
+    <dimen name="circular_progress_indicator_size">20.dp</dimen>
+    <dimen name="circular_progress_indicator_stroke_width">2.dp</dimen>
+    <dimen name="divider_size">11.dp</dimen>
+</resources>
